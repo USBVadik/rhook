@@ -1,6 +1,6 @@
 # RHOOK project status and accepted decisions
 
-**Status date: 26 November 2026.** Start here before proposing work. This is a
+**Status date: 28 November 2026.** Start here before proposing work. This is a
 public coordination index, not scientific evidence, native execution permission
 or a complete copy of private project history. Check the linked commit/PR state
 before acting; an accepted local milestone and a merged public release are
@@ -13,8 +13,10 @@ Ethereum Mainnet while private inputs and tools remain access-controlled.
 
 ## Public source and publication baseline
 
-This update was prepared against public main
-[`4b10966f`](https://github.com/USBVadik/rhook/commit/4b10966f3dc7df3fa0483c2f185d2a48a9355818).
+This status was prepared against public main
+[`7222ddb3`](https://github.com/USBVadik/rhook/commit/7222ddb3959ac82488603dbd874ae45d2c4293cc).
+The merged Ethereum research summary and [source-only Developer Consumer](../sdk/evidence-consumer/)
+are available in the public repository.
 [PR #21](https://github.com/USBVadik/rhook/pull/21) merged the previous project
 status and the Hookr cross-engine study. [PR #20](https://github.com/USBVadik/rhook/pull/20)
 was the only open public PR at preparation time. Its draft head was
@@ -33,6 +35,9 @@ as a historical planning snapshot.
 | Milestone | Established scope | What it does not establish |
 | --- | --- | --- |
 | [Ethereum P2P acquisition and tx70](research/ethereum-p2p-counterfactual.md) | Authenticated retained state and ACTUAL agreement across 195 transactions. One BRANCH changed the requested and consumed swap input from 30 to 90 USDT. | Arbitrary-history acquisition, an independent BRANCH execution proof or an open Ethereum runtime |
+| Ethereum Context On Demand and autonomous PREPARE | Private live acquisition prepared two exact, caller-selected Mainnet contexts without a subject or intervention. One used the existing Lab, API and controller to acquire, validate and register a reusable context ID automatically. Retained state authentication is relative to the parent root. ACTUAL agreement was checked during acquisition. | Arbitrary historical coverage, consensus anchoring for these contexts or independent offline replay |
+| Historical Ethereum V4 downstream study | One qualified V4 input change produced recorded swap-output differences in four later transactions whose signed inputs were preserved. The study records receipt/log projections and world roots. | Full downstream economic effects, independently reconstructible canonical receipt evidence or independent BRANCH verification |
+| Local Ethereum request workflow | Owned context IDs, capability discovery and user-defined input amounts use the existing Lab, API and controller. A follow-up EXECUTE reused the autonomously prepared context, ran a fresh ACTUAL/BRANCH pair under the qualified V4 profile and produced a portable comparison inspected by the private Common Consumer. | General V4 eligibility, public replay access or independent verification of execution by the Consumer |
 | [Portable consensus anchoring](research/ethereum-consensus-anchoring.md) | Private fresh offline checks of BLS finality, SSZ payload binding and EL ancestry down to the target and parent state root. The verifier uses an independently chosen trusted checkpoint. | Verification of the BRANCH state transition or finality independent of policy input |
 | [Common Developer Consumer](research/common-developer-consumer.md) | A local CLI and JS interface for recorded comparison and policy evaluation on two exact cases. The source-only Preview was locally packed, installed and exercised against the public Robinhood example. | Public consumption of the retained Pair03 or tx70 packages or self-service historical execution |
 | Linux amd64 userspace | Both exact cases were checked with network isolated in Linux. Node and the ELF ran as x86-64 userspace through Rosetta on an ARM64 kernel. Two retained-input builds matched all three ELF. | Native x86-64 kernel qualification. A clean rebuild from public inputs matched P1 only, with a hash mismatch for the EL anchor and consensus verifier |
@@ -129,6 +134,11 @@ Concrete defect reproduction, new admissible semantics or an external technical
 requirement can justify new work under its own scope and authorization.
 
 ## Latest accepted decisions and next necessary step
+
+**28 November 2026 — prepare an invited developer pilot.** The integrated
+Ethereum workflow is accepted locally. The next proposed milestone is one
+invited developer submitting a supported request on a retained context and
+reading the result programmatically. External execution access is pending.
 
 **26 November 2026 — keep disclosure and capability separate.** The next
 developer exercise is source-only inspection of the existing public
